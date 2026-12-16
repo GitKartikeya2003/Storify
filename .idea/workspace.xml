@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ce468740-8243-4484-91e7-02f85bd896f7" name="Changes" comment="Added Storage Service Microservice">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/java/com/example/Storage_Service/StorageServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/test/java/com/example/Storage_Service/StorageServiceApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "GitKartikeya2003"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/GitKartikeya2003/Storify.git",
+    "accountId": "57e8e698-3cc0-4dbc-a7c2-000ac867d627"
+  }
+}]]></component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0211000175929352" />
+      <entry key="MS500" value="1.760701344524211" />
+      <entry key="S2" value="4.223167208169922" />
+      <entry key="S5" value="6.018369734561207" />
+      <entry key="S10" value="6.904477164064357" />
+      <entry key="S30" value="7.608362687906925" />
+      <entry key="S60" value="7.800649955156984" />
+      <entry key="M2" value="7.899424381189658" />
+      <entry key="M5" value="7.959551294029583" />
+      <entry key="M10" value="7.979739042491847" />
+      <entry key="M15" value="7.986484546161712" />
+      <entry key="M30" value="7.9932381950344435" />
+      <entry key="H1" value="7.9966180773243964" />
+      <entry key="H2" value="7.998308783528784" />
+      <entry key="H4" value="7.999154327970385" />
+      <entry key="D1" value="7.999859045800548" />
+      <entry key="W1" value="7.999979863468773" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9795033310647467" />
+      <entry key="MS500" value="1.7455937144093299" />
+      <entry key="S2" value="4.209225704243134" />
+      <entry key="S5" value="6.008570018770274" />
+      <entry key="S10" value="6.8984236905874035" />
+      <entry key="S30" value="7.606026087113444" />
+      <entry key="S60" value="7.7994372047522065" />
+      <entry key="M2" value="7.898806518231119" />
+      <entry key="M5" value="7.9593013424066665" />
+      <entry key="M10" value="7.9796135947683124" />
+      <entry key="M15" value="7.986400809165557" />
+      <entry key="M30" value="7.993196273868154" />
+      <entry key="H1" value="7.996597103559558" />
+      <entry key="H2" value="7.998298293349111" />
+      <entry key="H4" value="7.999149082056006" />
+      <entry key="D1" value="7.999858171366946" />
+      <entry key="W1" value="7.999979738546884" />
+    </decayedShown>
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="3NYQsHFtWako5CEL9v8OvAZ9iPa" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.28" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.28" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ce468740-8243-4484-91e7-02f85bd896f7" name="Changes" comment="" />
+      <created>1797421726875</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797421726875</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Added Storage Service Microservice" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added Storage Service Microservice" />
+  </component>
+</project>
