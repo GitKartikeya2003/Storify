@@ -6,7 +6,6 @@ import com.example.Drive_Service.dtos.FileDownload;
 import com.example.Drive_Service.entity.DriveItem;
 import com.example.Drive_Service.enums.Kind;
 import feign.Response;
-import jakarta.transaction.Transactional;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
