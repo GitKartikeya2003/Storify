@@ -5,43 +5,41 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ce468740-8243-4484-91e7-02f85bd896f7" name="Changes" comment="Added Storage Service Microservice">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/.gitattributes" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/java/com/example/Storage_Service/StorageServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/test/java/com/example/Storage_Service/StorageServiceApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/java/com/example/Storage_Service/config/StorageProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/java/com/example/Storage_Service/controller/StorageController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/java/com/example/Storage_Service/repository/DataStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/java/com/example/Storage_Service/service/StorageService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Storage-Service/Storage-Service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/java/com/example/Storage_Service/StorageServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/Storage-Service/Storage-Service/src/main/java/com/example/Storage_Service/StorageServiceApplication.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "GitKartikeya2003"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;GitKartikeya2003&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/GitKartikeya2003/Storify.git",
-    "accountId": "57e8e698-3cc0-4dbc-a7c2-000ac867d627"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/GitKartikeya2003/Storify.git&quot;,
+    &quot;accountId&quot;: &quot;57e8e698-3cc0-4dbc-a7c2-000ac867d627&quot;
   }
-}]]></component>
+}</component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -51,70 +49,70 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0211000175929352" />
-      <entry key="MS500" value="1.760701344524211" />
-      <entry key="S2" value="4.223167208169922" />
-      <entry key="S5" value="6.018369734561207" />
-      <entry key="S10" value="6.904477164064357" />
-      <entry key="S30" value="7.608362687906925" />
-      <entry key="S60" value="7.800649955156984" />
-      <entry key="M2" value="7.899424381189658" />
-      <entry key="M5" value="7.959551294029583" />
-      <entry key="M10" value="7.979739042491847" />
-      <entry key="M15" value="7.986484546161712" />
-      <entry key="M30" value="7.9932381950344435" />
-      <entry key="H1" value="7.9966180773243964" />
-      <entry key="H2" value="7.998308783528784" />
-      <entry key="H4" value="7.999154327970385" />
-      <entry key="D1" value="7.999859045800548" />
-      <entry key="W1" value="7.999979863468773" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.715635142372194E-240" />
+      <entry key="S2" value="1.1444747971919409E-60" />
+      <entry key="S5" value="1.0554617829136589E-24" />
+      <entry key="S10" value="1.0277883711082599E-12" />
+      <entry key="S30" value="1.1994882374217603E-4" />
+      <entry key="S60" value="0.018969358863785757" />
+      <entry key="M2" value="0.3153665164330196" />
+      <entry key="M5" value="2.2371466977453904" />
+      <entry key="M10" value="5.398500684607033" />
+      <entry key="M15" value="7.8517561205209185" />
+      <entry key="M30" value="12.122245851503012" />
+      <entry key="H1" value="15.439832217031126" />
+      <entry key="H2" value="17.535782313273828" />
+      <entry key="H4" value="18.717643643728728" />
+      <entry key="D1" value="19.778904564870672" />
+      <entry key="W1" value="19.968229132476704" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.000000000002119" />
+      <entry key="S30" value="1.0001989084104252" />
+      <entry key="S60" value="1.0236637867472071" />
+      <entry key="M2" value="1.2896522703305953" />
+      <entry key="M5" value="2.3983747152585377" />
+      <entry key="M10" value="3.5462938291561255" />
+      <entry key="M15" value="4.235621589991615" />
+      <entry key="M30" value="5.280557743630775" />
+      <entry key="H1" value="6.025720117871036" />
+      <entry key="H2" value="6.479116035121835" />
+      <entry key="H4" value="6.730376096083274" />
+      <entry key="D1" value="6.9537183181744195" />
+      <entry key="W1" value="6.993354465037804" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9795033310647467" />
-      <entry key="MS500" value="1.7455937144093299" />
-      <entry key="S2" value="4.209225704243134" />
-      <entry key="S5" value="6.008570018770274" />
-      <entry key="S10" value="6.8984236905874035" />
-      <entry key="S30" value="7.606026087113444" />
-      <entry key="S60" value="7.7994372047522065" />
-      <entry key="M2" value="7.898806518231119" />
-      <entry key="M5" value="7.9593013424066665" />
-      <entry key="M10" value="7.9796135947683124" />
-      <entry key="M15" value="7.986400809165557" />
-      <entry key="M30" value="7.993196273868154" />
-      <entry key="H1" value="7.996597103559558" />
-      <entry key="H2" value="7.998298293349111" />
-      <entry key="H4" value="7.999149082056006" />
-      <entry key="D1" value="7.999858171366946" />
-      <entry key="W1" value="7.999979738546884" />
+      <entry key="MS100" value="1.421439656019732E-9" />
+      <entry key="MS500" value="0.017003788151106303" />
+      <entry key="S2" value="0.3611074274938585" />
+      <entry key="S5" value="0.6653567521785532" />
+      <entry key="S10" value="0.815694030983832" />
+      <entry key="S30" value="0.9346477895445066" />
+      <entry key="S60" value="1.0081658433562468" />
+      <entry key="M2" value="1.5820379021568662" />
+      <entry key="M5" value="4.616997375262051" />
+      <entry key="M10" value="8.930313886228683" />
+      <entry key="M15" value="12.075498793344067" />
+      <entry key="M30" value="17.395113533798995" />
+      <entry key="H1" value="21.461068085717223" />
+      <entry key="H2" value="24.012459717359164" />
+      <entry key="H4" value="25.446745714102875" />
+      <entry key="D1" value="26.732402417686934" />
+      <entry key="W1" value="26.961551896111004" />
     </decayedShown>
   </component>
   <component name="ProjectCodeStyleSettingsMigration">
     <option name="version" value="2" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 3
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="3NYQsHFtWako5CEL9v8OvAZ9iPa" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -130,8 +128,10 @@
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm"
   }
@@ -152,6 +152,15 @@
       <option name="presentableId" value="Default" />
       <updated>1797421726875</updated>
     </task>
+    <task id="LOCAL-00001" summary="Added Storage Service Microservice">
+      <option name="closed" value="true" />
+      <created>1797423802323</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797423802324</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
